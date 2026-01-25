@@ -36,6 +36,7 @@ function SignupForm() {
         <Input
           type="email"
           id="email"
+          placeholder="Valid mails only..."
           disabled={isLoading}
           {...register("email", {
             required: "This field is required",
